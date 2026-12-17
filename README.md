@@ -4,7 +4,7 @@
 
 **Computer Science student**
 
-`C` · `Python` · `HTML/CSS` · `SQL`
+`C` · `Python` · `HTML/CSS` · `SQL` · `TypeScript` 
 
 Interested in **software, cybersecurity, AI and languages**.
 
